@@ -1,0 +1,17 @@
+{
+  "name": "eye360-pabal-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted Pabal agent for EYE360 SOLUTIONS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ethers": "^6.13.5",
+    "express": "^4.21.2"
+  }
+}
